@@ -1,8 +1,8 @@
 ---
-title: YOUR NAME
+title: Doruk Durmuşoğlu
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Doruk Durmuşoğlu 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
@@ -52,4 +52,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+I like the third lab most. I learned new things.
