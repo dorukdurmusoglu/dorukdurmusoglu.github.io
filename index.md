@@ -26,6 +26,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/dorukdurmusoglu/dorukdurmusoglu.github.io/tree/main/labs/lab07-stacks-queues) |
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/dorukdurmusoglu/dorukdurmusoglu.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/dorukdurmusoglu/dorukdurmusoglu.github.io/tree/main/labs/lab09-sorting) |
+
 ---
 
 ## 📈 Big-O cheat sheet (what I learned)
@@ -49,4 +50,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-I like the third lab most. I learned new things.
+My favorite lab was Lab 3, because complexity analysis is a very valuable topic from both a computer engineering and a mathematical point of view.
